@@ -1,0 +1,18 @@
+﻿api:
+  tronscan: "https://apilist.tronscanapi.com/api"
+  coingecko: "https://api.coingecko.com/api/v3"
+
+api_key: "33125181-6fcd-45ed-8eb6-c9c736985733"
+
+batch:
+  transaction_limit: 50
+  write_batch: 500
+
+progress_dir: "progress"
+
+db:
+  host: "db"
+  port: 5432
+  user: "monitor"
+  password: "secret"
+  database: "monitor_db"
